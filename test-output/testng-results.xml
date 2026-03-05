@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-05T21:06:30 IST" name="Default suite" finished-at="2026-03-05T21:06:32 IST" duration-ms="2578">
+    <groups>
+    </groups>
+    <test started-at="2026-03-05T21:06:30 IST" name="Default test" finished-at="2026-03-05T21:06:32 IST" duration-ms="2578">
+      <class name="assignment.qa.tests.CryptoApiTest">
+        <test-method signature="testBitcoinApi()[pri:0, instance:assignment.qa.tests.CryptoApiTest@145f66e3]" started-at="2026-03-05T21:06:30 IST" name="testBitcoinApi" finished-at="2026-03-05T21:06:32 IST" duration-ms="2524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBitcoinApi -->
+      </class> <!-- assignment.qa.tests.CryptoApiTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
